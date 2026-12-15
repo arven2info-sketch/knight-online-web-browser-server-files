@@ -23,7 +23,8 @@ R10Dev için hazırlanan bu proje, **Knight Online Ares** deneyimini web tarayı
 - `launcher.html` — oyun başlatıcısı
 - `oyun.html` — tarayıcıdaki oyun ekranı
 - `envanter.html`, `magaza.html` — envanter ve mağaza sayfaları
-- `js/` — istemci ve arayüz kodları
+- `src/` — istemci, oyun ve arayüz JavaScript modülleri
+- `dist/js/` — Vite derlemesinin ürettiği sürümlenmiş tarayıcı paketleri
 - `assets/`, `k2d/` — oyun ve arayüz kaynakları
 - `vendor/` — istemcinin kullandığı üçüncü taraf kütüphaneler
 

@@ -1,1 +1,1 @@
-import '../js/launcher-sayfa.js'
+import './launcher-sayfa.js'

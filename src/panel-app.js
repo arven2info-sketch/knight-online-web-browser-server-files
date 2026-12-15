@@ -1,5 +1,5 @@
 // KO Web paneli — tek sayfa, adres çubuğundaki #bölüm ile gezinir. Veriler Supabase'den (RLS korumalı) gelir.
-import { SUPABASE_URL, SUPABASE_KEY } from './js/config.js';
+import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 const $ = (s, r = document) => r.querySelector(s);
@@ -164,7 +164,7 @@ async function login(e) {
   if (error) flash(trErr(error)); else { f.reset(); flash('Giriş yapıldı.', 'tamam'); if (['giris', 'kayit'].includes(current())) go('hesap'); }
 }
 
-import { siralamaSayfa, yoneticiSayfa, panelBagla } from './js/web-panel.js';
+import { siralamaSayfa, yoneticiSayfa, panelBagla } from './web-panel.js';
 panelBagla({ sb, $, esc, fmt, flash, go: (p) => go(p), hashParam: () => hashParam(), oturum: () => session, loading });
 
 // ───────── yönlendirme

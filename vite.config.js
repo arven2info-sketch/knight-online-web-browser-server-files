@@ -26,7 +26,7 @@ function staticGameFiles() {
     apply: 'build',
     async closeBundle() {
       const output = path.join(root, 'dist')
-      for (const directory of ['assets', 'k2d', 'vendor', 'js']) {
+      for (const directory of ['assets', 'k2d', 'vendor']) {
         await cp(path.join(root, directory), path.join(output, directory), { recursive: true, force: true })
       }
       for (const file of ['sw.js', 'client.css', 'panel.css']) {

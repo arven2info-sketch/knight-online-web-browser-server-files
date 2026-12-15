@@ -1,2 +1,2 @@
-import '../js/boot.js'
-import '../js/main.js'
+import './boot.js'
+import './main.js'
